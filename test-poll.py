@@ -1,4 +1,4 @@
-from crypto_zk import (
+from crypto_zkp import (
     generate_keypair,
     prove_ring_membership,
     verify_ring_membership,

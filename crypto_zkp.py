@@ -312,5 +312,5 @@ def verify_ring_membership(
     )
 
 
-if __name__ == "__main__":
-    # Create 5 eligible voters
+# if __name__ == "__main__":
+#     # Create 5 eligible voters
